@@ -13,8 +13,6 @@ app.use("/api/posts", postRoutes)
 
 
 
-
-
 app.get("/", (req, res) => {
     res.send("Successful...")
 })
